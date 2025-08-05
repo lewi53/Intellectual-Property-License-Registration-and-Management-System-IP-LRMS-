@@ -1,0 +1,2 @@
+# Intellectual-Property-License-Registration-and-Management-System-IP-LRMS-
+This project introduces an online Intellectual Property License Registration and Management System (IP-LRMS) that streamlines the registration, licensing, and renewal process of intellectual property (IP) rights.With features like secure user registration, automated certificate generation, payment integration, and admin dashboards,
